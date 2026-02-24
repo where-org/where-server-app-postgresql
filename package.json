@@ -1,0 +1,22 @@
+{
+  "name": "@where-org/where-server-app-postgresql",
+  "version": "2.0.0",
+  "description": "PostgreSQL app module for where-server",
+  "license": "MIT",
+  "author": "masafumi sasahara <masafumi@sashara.io> (https://github.com/masafumi-sasahara/)",
+  "homepage": "https://where-org.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/where-org/where-server-app-postgresql.git"
+  },
+  "keywords": [
+    "where-server",
+    "where-serve-app-module",
+    "PostgreSQL"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "pg": "^8.18.0"
+  }
+}
