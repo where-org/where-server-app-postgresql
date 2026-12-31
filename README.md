@@ -49,6 +49,8 @@ Add the following to `config/server-app.yaml`.
 | `password` | Password.            |
 | `database` | Database name.       |
 
+Each connection runs `SET standard_conforming_strings = on`, so that backslashes in strings are treated as plain characters.
+
 Each scope is a table name. Create the tables beforehand. `post` uses `RETURNING id`, so each table needs an `id` column.
 
 ## Conditions

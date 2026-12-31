@@ -49,6 +49,8 @@ npm i @where-org/where-server-app-postgresql
 | `password` | パスワード |
 | `database` | データベース名 |
 
+接続ごとに `SET standard_conforming_strings = on` を実行します。文字列の中のバックスラッシュを、そのままの文字として扱うためです。
+
 scope はテーブル名です。テーブルは先に作っておきます。`post` は `RETURNING id` を使うので、テーブルに `id` 列が必要です。
 
 ## 条件
